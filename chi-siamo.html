@@ -3,40 +3,55 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/launch.js"></script>
 <title>Chi siamo — Selfmanagers</title>
-<meta name="description" content="Selfmanagers nasce dalla passione per il digitale: Giuliano Cassone e Nicholas Turchiarulo, social media e sviluppo web.">
+<meta name="description" content="Selfmanagers nasce dalla passione per il digitale. Il team: Giuliano Cassone (social media), Nicholas Turchiarulo (sviluppo web) e Vanessa Locorotondo (fotografia).">
+<link rel="canonical" href="https://selfmanagers.it/chi-siamo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Selfmanagers">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Chi siamo — Selfmanagers">
+<meta property="og:description" content="Selfmanagers nasce dalla passione per il digitale. Il team: Giuliano Cassone (social media), Nicholas Turchiarulo (sviluppo web) e Vanessa Locorotondo (fotografia).">
+<meta property="og:url" content="https://selfmanagers.it/chi-siamo.html">
+<meta property="og:image" content="https://selfmanagers.it/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F4F1EB">
-<link rel="icon" href="images/logo-purple.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300..800&display=swap">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('js')</script>
-<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script defer integrity="sha384-XmJ9SoHtVOHoQUcKvFAzVXwdkKo1Ie3bhmSoIAkcdsHGaIrVJIkmozyq0FJeb/Ly" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script defer integrity="sha384-wl5TeDVvOWt30Pbf8aSo2ZrzsOjddu3avOBvHe+p+OhJt9gP6w9YXmDkN5DK2/dF" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script defer integrity="sha384-SWJ0lLVRoipvHh59xj0pL7uC7Ih51F+5smaFtrG+2nr+TlDZU5SYJHmxfolbeNTr" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js"></script>
+<script defer integrity="sha384-jqpi9VmOdhyLoLURgjCn7EpnG9BbnHW57ibIZoeaIU+erWDH3k8fQQg0xH2ySjnw" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
 <script defer src="js/main.js"></script>
+<script defer src="js/stats.js"></script>
 </head>
 <body>
 <header class="nav" id="nav">
   <div class="nav-inner">
     <a href="index.html" class="logo" aria-label="Selfmanagers — Home"><img src="images/logo-mark.png" alt="" width="600" height="383"><span>selfmanagers</span></a>
-    <nav aria-label="Principale"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="chi-siamo.html" aria-current="page">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
+    <nav aria-label="Principale"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="prezzi.html">Prezzi</a></li><li><a href="chi-siamo.html" aria-current="page">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
     <a href="contatti.html" class="btn btn-dark nav-cta">Parliamone <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     <button class="menu-btn" aria-label="Apri menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
   </div>
 </header>
 <div class="mobile-menu" id="mobile-menu">
-  <ul><li><a href="index.html">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="chi-siamo.html" aria-current="page">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul>
-  <p class="muted">selfmanagers.it@gmail.com<br>+39 331 147 1560 · +39 350 966 4712</p>
+  <ul><li><a href="index.html">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="prezzi.html">Prezzi</a></li><li><a href="chi-siamo.html" aria-current="page">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul>
+  <p class="muted">selfmanagers.it@gmail.com<br>+39 331 147 1560 · +39 350 966 4712 · +39 348 322 7990</p>
 </div>
 <main>
 <section class="page-head">
   <div class="wrap">
     <span class="eyebrow" data-reveal>Chi siamo</span>
     <div class="page-head-row ph-center">
-      <h1 class="h1" data-split>Due professionisti, una <em>visione comune</em></h1>
+      <h1 class="h1" data-split>Tre professionisti, una <em>visione comune</em></h1>
       <p class="lead" data-reveal>Selfmanagers nasce dalla passione per il digitale e dalla convinzione che ogni azienda meriti una presenza online straordinaria.</p>
     </div>
   </div>
@@ -44,8 +59,8 @@
 
 <section class="section" style="padding-top:0">
   <div class="wrap bento">
-    <div class="tile tile-img c-7 r-2" style="min-height:560px" data-reveal data-lightbox>
-      <img src="images/chi_siamo.webp" alt="Il team Selfmanagers" style="object-position:center top" data-parallax>
+    <div class="tile tile-img c-7 r-2 ch-hero" style="min-height:560px" data-reveal data-lightbox data-full="images/team-ufficio-full.webp">
+      <img src="images/team-ufficio.webp" alt="Il team Selfmanagers: Nicholas, Vanessa e Giuliano" style="object-position:center top" data-parallax>
       <div class="tile-cap"><h4>Selfmanagers</h4><p>Agenzia digitale</p></div>
     </div>
     <div class="tile t-white c-5 story" data-reveal>
@@ -68,8 +83,8 @@
       <a href="contatti.html" class="btn btn-dark" data-reveal>Lavora con noi <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
     <div class="bento">
-      <article class="tile t-ink c-6 member" data-reveal>
-        <div class="member-photo" data-lightbox data-full="images/team/giuliano.png"><img src="images/team/giuliano-foto.webp" alt="Giuliano Cassone" loading="lazy" style="object-position:40% 45%"><span class="member-chip">01 · Social</span></div>
+      <article class="tile t-ink c-4 member" data-reveal>
+        <div class="member-photo" data-lightbox data-full="images/team/giuliano-full.webp"><img src="images/team/giuliano.webp" alt="Giuliano Cassone" loading="lazy" style="object-position:50% 20%"><span class="member-chip">01 · Social</span></div>
         <div class="member-body">
           <span class="member-role">Founder · Social Media Strategist</span>
           <h3 class="h2">Giuliano <em>Cassone</em></h3>
@@ -78,14 +93,24 @@
           <div class="tags tile-foot"><span class="tag">Social Strategy</span><span class="tag">Content Creation</span><span class="tag">Meta Ads</span><span class="tag">Community Mgmt</span></div>
         </div>
       </article>
-      <article class="tile t-ink c-6 member" data-reveal>
-        <div class="member-photo" data-lightbox data-full="images/team/nicholas.png"><img src="images/team/nicholas-foto.webp" alt="Nicholas Turchiarulo" loading="lazy" style="object-position:60% 40%"><span class="member-chip">02 · Web</span></div>
+      <article class="tile t-ink c-4 member" data-reveal>
+        <div class="member-photo" data-lightbox data-full="images/team/nicholas-full.webp"><img src="images/team/nicholas.webp" alt="Nicholas Turchiarulo" loading="lazy" style="object-position:50% 20%"><span class="member-chip">02 · Web</span></div>
         <div class="member-body">
           <span class="member-role">Web Developer &amp; Digital Designer</span>
           <h3 class="h2">Nicholas <em>Turchiarulo</em></h3>
           <p>Nicholas è l'architetto digitale del team. Sviluppa siti web moderni, veloci e ottimizzati per la conversione, curando ogni dettaglio dall'esperienza utente alla performance tecnica.</p>
           <p>Con competenze che spaziano dal design allo sviluppo, garantisce prodotti digitali che non solo sono belli, ma funzionano davvero.</p>
           <div class="tags tile-foot"><span class="tag">Web Design</span><span class="tag">Frontend Dev</span><span class="tag">Backend Dev</span><span class="tag">UX/UI</span><span class="tag">SEO</span></div>
+        </div>
+      </article>
+      <article class="tile t-ink c-4 member" data-reveal>
+        <div class="member-photo" data-lightbox data-full="images/team/vanessa-full.webp"><img src="images/team/vanessa.webp" alt="Vanessa Locorotondo" loading="lazy" style="object-position:50% 20%"><span class="member-chip">03 · Foto</span></div>
+        <div class="member-body">
+          <span class="member-role">Fotografa</span>
+          <h3 class="h2">Vanessa <em>Locorotondo</em></h3>
+          <p>Vanessa è lo sguardo fotografico di Selfmanagers. Racconta attività, persone e prodotti con immagini curate, pensate per i siti e per i social.</p>
+          <p>Dai ritratti del team agli shooting nei locali, dà ai contenuti dei clienti un'identità visiva riconoscibile.</p>
+          <div class="tags tile-foot"><span class="tag">Shooting</span><span class="tag">Ritratti</span><span class="tag">Foto per social</span><span class="tag">Foto per siti</span></div>
         </div>
       </article>
     </div>
@@ -128,13 +153,13 @@
       <a href="contatti.html" class="btn btn-light">Consulenza gratuita <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
     <div class="footer-grid">
-      <div><h5>Selfmanagers</h5><p>Agenzia creativa: siti web, social media, grafica e branding. Un post alla volta, con una visione chiara.</p></div>
-      <div><h5>Pagine</h5><ul><li><a href="index.html">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul></div>
-      <div><h5>Contatti</h5><ul><li><a href="mailto:selfmanagers.it@gmail.com">selfmanagers.it@gmail.com</a></li><li><a href="tel:+393311471560">+39 331 147 1560</a></li><li><a href="tel:+393509664712">+39 350 966 4712</a></li></ul></div>
+      <div><h5>Selfmanagers</h5><p>Agenzia creativa: siti web, social media, fotografia, grafica e branding. Un post alla volta, con una visione chiara.</p></div>
+      <div><h5>Pagine</h5><ul><li><a href="index.html">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="prezzi.html">Prezzi</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul></div>
+      <div><h5>Contatti</h5><ul><li><a href="mailto:selfmanagers.it@gmail.com">selfmanagers.it@gmail.com</a></li><li><a href="tel:+393311471560">+39 331 147 1560</a></li><li><a href="tel:+393509664712">+39 350 966 4712</a></li><li><a href="tel:+393483227990">+39 348 322 7990</a></li></ul></div>
       <div><h5>Social</h5><ul><li><a href="https://www.instagram.com/selfmanagers?igsh=b21jdWtxZGg1ZW9y" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/share/1TnaELLBbr/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
     </div>
     <div class="wordmark" aria-hidden="true"><img src="images/logo-mark-white.png" alt="" width="600" height="383"><span>selfmanagers</span></div>
-    <div class="footer-bottom"><span>© 2026 Selfmanagers</span><span>Tutti i diritti riservati</span></div>
+    <div class="footer-bottom"><span>© 2026 Selfmanagers</span><span><a href="privacy.html">Privacy</a> · Tutti i diritti riservati</span></div>
   </div>
 </footer>
 <div class="m-cta" aria-hidden="true"><a href="contatti.html" class="m-cta-main" tabindex="-1">Parliamo del tuo progetto <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="https://wa.me/393311471560" target="_blank" rel="noopener" class="m-cta-wa" tabindex="-1" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89S18.6 0 12.05 0zm5.42 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49 2.5 1.08 3 .86 3.57.8.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35z"/></svg></a></div>

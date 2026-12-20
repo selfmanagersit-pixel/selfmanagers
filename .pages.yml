@@ -1,0 +1,217 @@
+media:
+  input: images
+  output: /images
+  rename: safe
+
+content:
+  - name: foto
+    label: Foto di Vanessa
+    type: file
+    path: data/foto.json
+    fields:
+      - name: foto
+        label: Foto
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {serie} — {alt}"
+        description: L'ordine qui è l'ordine nel portfolio. Le foto caricate vengono ottimizzate in automatico dopo il salvataggio.
+        fields:
+          - name: src
+            label: Foto
+            type: image
+            required: true
+            options:
+              path: images/portfolio/foto
+              extensions: [jpg, jpeg, png, webp]
+          - name: serie
+            label: Serie
+            type: select
+            required: true
+            options:
+              values:
+                - { value: commerciale, label: Commerciale }
+                - { value: moda, label: Moda }
+                - { value: eventi, label: Eventi }
+                - { value: gender-reveal, label: Gender reveal }
+                - { value: sfilata, label: Sfilata }
+                - { value: street, label: Street }
+                - { value: ritratti, label: Ritratti }
+                - { value: prodotti, label: Prodotti }
+                - { value: food, label: Food }
+          - name: alt
+            label: Descrizione breve
+            type: string
+            description: Cosa si vede nella foto (serve a Google e a chi usa lettori di schermo).
+          - { name: thumb, type: string, hidden: true }
+          - { name: w, type: number, hidden: true }
+          - { name: h, type: number, hidden: true }
+
+  - name: social
+    label: Lavori social
+    type: file
+    path: data/social.json
+    fields:
+      - name: progetti
+        label: Clienti social (griglia)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{nome}"
+        description: Il primo cliente esce grande. La griglia si ripete ogni 4.
+        fields:
+          - name: img
+            label: Immagine
+            type: image
+            required: true
+            options:
+              path: images/portfolio/social
+              extensions: [jpg, jpeg, png, webp]
+          - { name: nome, label: Nome cliente, type: string, required: true }
+          - { name: settore, label: Settore, type: string }
+          - { name: descrizione, label: Descrizione, type: string }
+      - name: galleria
+        label: Galleria loghi e contenuti
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{alt}"
+        fields:
+          - name: img
+            label: Immagine
+            type: image
+            required: true
+            options:
+              path: images/portfolio/carosello
+              extensions: [jpg, jpeg, png, webp]
+          - { name: alt, label: Descrizione, type: string }
+          - name: tipo
+            label: Come mostrarla
+            type: select
+            default: foto
+            options:
+              values:
+                - { value: foto, label: Foto (riempie il riquadro) }
+                - { value: logo, label: Logo (intero, con margini) }
+                - { value: logo-grande, label: Logo grande }
+
+  - name: siti
+    label: Siti web
+    type: file
+    path: data/siti.json
+    fields:
+      - name: siti
+        label: Siti
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{nome} {accento}"
+        fields:
+          - { name: nome, label: Nome, type: string, required: true }
+          - { name: accento, label: Parte in viola del nome, type: string }
+          - { name: descrizione, label: Descrizione, type: string }
+          - { name: tag, label: Tag, type: string, list: true }
+          - { name: url, label: Indirizzo del sito, type: string, required: true, pattern: "^https?://.+" }
+          - name: colore
+            label: Colore della scheda
+            type: select
+            default: t-lilac
+            options:
+              values:
+                - { value: t-lilac, label: Lilla }
+                - { value: t-ink, label: Scuro }
+                - { value: t-paper, label: Carta }
+          - name: shot_mobile
+            label: Schermata telefono (riserva)
+            type: image
+            options: { path: images/portfolio/web, extensions: [jpg, jpeg, png, webp] }
+          - name: shot_desktop
+            label: Schermata desktop (riserva)
+            type: image
+            options: { path: images/portfolio/web, extensions: [jpg, jpeg, png, webp] }
+          - name: logo
+            label: Logo (facoltativo)
+            type: image
+            options: { path: images/portfolio/carosello, extensions: [jpg, jpeg, png, webp] }
+          - { name: nome_anteprima, label: Nome nell'anteprima (facoltativo), type: string }
+          - name: anteprima_statica
+            label: Mostra solo la schermata (per siti pesanti, es. 3D)
+            type: boolean
+            default: false
+
+  - name: prezzi
+    label: Prezzi
+    type: file
+    path: data/prezzi.json
+    fields:
+      - name: sezioni
+        label: Listini
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{tab}"
+        fields:
+          - { name: id, label: Codice (senza spazi), type: string, required: true, pattern: "^[a-z0-9-]+$", description: "Usato nei link, es. prezzi.html#prezzi-web. Non cambiarlo per i listini esistenti." }
+          - { name: tab, label: Nome della linguetta, type: string, required: true }
+          - { name: eyebrow, label: Etichetta piccola, type: string }
+          - { name: titolo, label: Titolo, type: string }
+          - { name: accento, label: Parte in viola del titolo, type: string }
+          - { name: intro, label: Introduzione, type: text }
+          - name: pacchetti
+            label: Pacchetti
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{nome} — {prezzo}"
+            fields:
+              - { name: nome, label: Nome, type: string, required: true }
+              - { name: per, label: Per chi è, type: string }
+              - { name: prezzo, label: Prezzo, type: string, required: true, description: "Es. 490 € oppure da 1.400 €" }
+              - { name: barrato, label: Prezzo barrato (facoltativo), type: string }
+              - { name: unita, label: Dopo il prezzo, type: string, description: "Es. /mese, una tantum, pacchetto" }
+              - { name: voci, label: Cosa include, type: string, list: true }
+              - { name: evidenza, label: Pacchetto in evidenza (scuro), type: boolean, default: false }
+              - { name: badge, label: Etichetta (es. Il più scelto), type: string }
+              - { name: bottone, label: Testo del pulsante, type: string, default: Richiedi }
+          - name: mini
+            label: Prezzi singoli
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{titolo} — {prezzo}"
+            fields:
+              - { name: titolo, label: Titolo, type: string, required: true }
+              - { name: prezzo, label: Prezzo, type: string, required: true }
+              - { name: testo, label: Descrizione, type: string }
+          - name: schede
+            label: Schede extra
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{titolo}"
+            fields:
+              - { name: titolo, label: Titolo, type: string }
+              - name: tabella
+                label: Tabella durate (1, 3, 6 mesi)
+                type: object
+                list: true
+                fields:
+                  - { name: piano, label: Pacchetto, type: string }
+                  - { name: m1, label: 1 mese, type: string }
+                  - { name: m3, label: 3 mesi, type: string }
+                  - { name: r3, label: Risparmio 3 mesi, type: string }
+                  - { name: m6, label: 6 mesi, type: string }
+                  - { name: r6, label: Risparmio 6 mesi, type: string }
+              - { name: voci, label: Etichette, type: string, list: true }
+              - { name: nota, label: Nota, type: string }
+              - { name: bottone, label: Pulsante verso Contatti (facoltativo), type: string }
+          - { name: nota, label: Nota sotto il listino, type: string }
+      - { name: nota_legale, label: Nota in fondo alla pagina, type: string }

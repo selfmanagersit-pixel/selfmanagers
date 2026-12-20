@@ -1,0 +1,325 @@
+{
+  "sezioni": [
+    {
+      "id": "web",
+      "tab": "Siti web",
+      "eyebrow": "Siti web · Nicholas",
+      "titolo": "Siti",
+      "accento": "su misura",
+      "intro": "Dominio, hosting e un anno di assistenza Cura sono già inclusi. Foto e testi li facciamo noi.",
+      "pacchetti": [
+        {
+          "nome": "Landing page",
+          "per": "Per chi ha solo Instagram o Facebook e vuole farsi trovare su Google.",
+          "prezzo": "490 €",
+          "barrato": "",
+          "unita": "una tantum",
+          "voci": [
+            "1 pagina completa",
+            "Testi scritti da noi",
+            "Scheda Google sistemata",
+            "Prenotazioni via WhatsApp o telefono",
+            "Mappa e contatti",
+            "Versione in inglese inclusa",
+            "1 giro di revisioni",
+            "Pronto in 7–10 giorni"
+          ],
+          "evidenza": false,
+          "badge": "",
+          "bottone": "Richiedi"
+        },
+        {
+          "nome": "Standard",
+          "per": "Per chi vuole più clienti e richieste dal sito.",
+          "prezzo": "790 €",
+          "barrato": "",
+          "unita": "una tantum",
+          "voci": [
+            "Fino a 5 pagine",
+            "Modulo richieste o prenotazioni",
+            "SEO locale",
+            "Animazioni leggere",
+            "Versione in inglese inclusa",
+            "2 giri di revisioni",
+            "Pronto in 2–3 settimane"
+          ],
+          "evidenza": true,
+          "badge": "Il più scelto",
+          "bottone": "Richiedi"
+        },
+        {
+          "nome": "Premium",
+          "per": "Per chi vuole un sito che nessun altro in zona ha.",
+          "prezzo": "da 1.400 €",
+          "barrato": "",
+          "unita": "",
+          "voci": [
+            "Design unico",
+            "Animazioni avanzate e 3D",
+            "Shooting fotografico",
+            "Versione in inglese inclusa",
+            "3 giri di revisioni",
+            "Pronto in 3–5 settimane"
+          ],
+          "evidenza": false,
+          "badge": "",
+          "bottone": "Richiedi"
+        }
+      ],
+      "mini": [
+        {
+          "titolo": "Menù digitale",
+          "prezzo": "150–200 €",
+          "testo": "Il tuo menù sul telefono dei clienti, con un QR da mettere sui tavoli. Facile da aggiornare."
+        }
+      ],
+      "schede": [],
+      "nota": "Revisioni extra: 30 € l'ora, con preventivo prima di iniziare."
+    },
+    {
+      "id": "social",
+      "tab": "Social",
+      "eyebrow": "Social · Giuliano",
+      "titolo": "Pacchetti",
+      "accento": "social",
+      "intro": "Tu pensi alla tua attività, ai social pensiamo noi. Riprese, montaggio e pubblicazione: tutto incluso.",
+      "pacchetti": [
+        {
+          "nome": "Silver",
+          "per": "Per chi vuole iniziare a farsi vedere.",
+          "prezzo": "179 €",
+          "barrato": "200 €",
+          "unita": "/mese",
+          "voci": [
+            "2 reel al mese",
+            "Riprese e montaggio",
+            "Testi dei post",
+            "Pubblicazione inclusa"
+          ],
+          "evidenza": false,
+          "badge": "",
+          "bottone": "Richiedi"
+        },
+        {
+          "nome": "Gold",
+          "per": "Un contenuto a settimana, per restare sempre presente.",
+          "prezzo": "299 €",
+          "barrato": "400 €",
+          "unita": "/mese",
+          "voci": [
+            "4 reel al mese",
+            "Riprese e montaggio",
+            "Testi dei post",
+            "Pubblicazione inclusa"
+          ],
+          "evidenza": true,
+          "badge": "Il più scelto",
+          "bottone": "Richiedi"
+        },
+        {
+          "nome": "Platinum",
+          "per": "Due contenuti a settimana, per un profilo sempre attivo e curato.",
+          "prezzo": "449 €",
+          "barrato": "560 €",
+          "unita": "/mese",
+          "voci": [
+            "4 reel + 4 post al mese",
+            "Riprese, montaggio e grafiche",
+            "Testi dei post",
+            "Calendario editoriale",
+            "Pubblicazione inclusa"
+          ],
+          "evidenza": false,
+          "badge": "",
+          "bottone": "Richiedi"
+        }
+      ],
+      "mini": [],
+      "schede": [
+        {
+          "titolo": "Scegli quanto restare e risparmia",
+          "tabella": [
+            {
+              "piano": "Silver",
+              "m1": "179 €",
+              "m3": "499 €",
+              "r3": "risparmi 38 €",
+              "m6": "949 €",
+              "r6": "risparmi 125 €"
+            },
+            {
+              "piano": "Gold",
+              "m1": "299 €",
+              "m3": "849 €",
+              "r3": "risparmi 48 €",
+              "m6": "1.599 €",
+              "r6": "risparmi 195 €"
+            },
+            {
+              "piano": "Platinum",
+              "m1": "449 €",
+              "m3": "1.249 €",
+              "r3": "risparmi 98 €",
+              "m6": "2.399 €",
+              "r6": "risparmi 295 €"
+            }
+          ],
+          "voci": [],
+          "nota": "Gli sconti valgono con il pagamento anticipato.",
+          "bottone": ""
+        },
+        {
+          "titolo": "Serve solo un contenuto?",
+          "tabella": [],
+          "voci": [
+            "Reel singolo · 100 €",
+            "Post singolo · 40 €"
+          ],
+          "nota": "Riprese incluse nella zona di Fasano e dintorni. Prezzo barrato: valore degli stessi contenuti comprati singolarmente.",
+          "bottone": "Non sai quale scegliere? Scrivici"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "id": "foto",
+      "tab": "Foto",
+      "eyebrow": "Foto · Vanessa",
+      "titolo": "Servizi",
+      "accento": "fotografici",
+      "intro": "Shooting, foto per la tua attività ed eventi. Tutte le foto ti arrivano via link, già incluse nel prezzo.",
+      "pacchetti": [
+        {
+          "nome": "Photoshoot",
+          "per": "Ritratti e foto personali, in esterna o in location.",
+          "prezzo": "80–100 €",
+          "barrato": "",
+          "unita": "",
+          "voci": [
+            "Circa 1 ora e 30",
+            "Foto via link incluse",
+            "Consegna in 5–7 giorni"
+          ],
+          "evidenza": false,
+          "badge": "",
+          "bottone": "Prenota"
+        },
+        {
+          "nome": "Servizi commerciali",
+          "per": "Foto per attività, prodotti, siti e social.",
+          "prezzo": "120–150 €",
+          "barrato": "",
+          "unita": "",
+          "voci": [
+            "Da 1 ora a 1 ora e 30",
+            "Foto via link incluse",
+            "Consegna in 5–7 giorni"
+          ],
+          "evidenza": false,
+          "badge": "",
+          "bottone": "Prenota"
+        },
+        {
+          "nome": "Cerimonia + festa",
+          "per": "Tutta la giornata in un unico pacchetto.",
+          "prezzo": "230 €",
+          "barrato": "",
+          "unita": "pacchetto",
+          "voci": [
+            "Cerimonia completa",
+            "Festa fino a 4 ore",
+            "Foto via link incluse",
+            "Consegna in 5–7 giorni"
+          ],
+          "evidenza": true,
+          "badge": "Risparmi 50 €",
+          "bottone": "Prenota"
+        }
+      ],
+      "mini": [
+        {
+          "titolo": "Cerimonia",
+          "prezzo": "100 €",
+          "testo": "Solo la cerimonia. Foto via link incluse."
+        },
+        {
+          "titolo": "Festa",
+          "prezzo": "180 €",
+          "testo": "Fino a 4 ore. Ogni ora in più: 30 €."
+        }
+      ],
+      "schede": [
+        {
+          "titolo": "Extra",
+          "tabella": [],
+          "voci": [
+            "30 stampe al momento · 30 €",
+            "Ogni 10 stampe in più · 10 €",
+            "Chiavetta USB · 15 €"
+          ],
+          "nota": "Le stampe al momento vengono fatte durante l'evento.",
+          "bottone": ""
+        },
+        {
+          "titolo": "Come funziona",
+          "tabella": [],
+          "voci": [
+            "Foto via link · incluse",
+            "Consegna · 5–7 giorni",
+            "Acconto eventi · 30%"
+          ],
+          "nota": "Per cerimonie e feste l'acconto blocca la data.",
+          "bottone": "Chiedi la disponibilità"
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "id": "cura",
+      "tab": "Cura",
+      "eyebrow": "Assistenza",
+      "titolo": "Cura",
+      "accento": "e Cura+",
+      "intro": "Il primo anno di Cura è incluso nel prezzo del sito. Dal secondo anno scegli tu, senza vincoli.",
+      "pacchetti": [
+        {
+          "nome": "Cura",
+          "per": "Il sito funziona sempre, senza pensieri.",
+          "prezzo": "19 €",
+          "barrato": "",
+          "unita": "/mese · o 190 € all'anno",
+          "voci": [
+            "Rinnovo dominio (intestato a te)",
+            "Hosting",
+            "1 email sul tuo dominio",
+            "Backup e aggiornamenti di sicurezza",
+            "Assistenza WhatsApp entro 24 h lavorative"
+          ],
+          "evidenza": false,
+          "badge": "",
+          "bottone": "Attiva Cura"
+        },
+        {
+          "nome": "Cura+",
+          "per": "Chi lavora per te ogni mese.",
+          "prezzo": "39 €",
+          "barrato": "",
+          "unita": "/mese · o 390 € all'anno",
+          "voci": [
+            "Tutto Cura",
+            "1 modifica al mese (fino a 30 min)",
+            "Gestione scheda Google",
+            "Report mensile di visite, chiamate e richieste"
+          ],
+          "evidenza": true,
+          "badge": "",
+          "bottone": "Attiva Cura+"
+        }
+      ],
+      "mini": [],
+      "schede": [],
+      "nota": ""
+    }
+  ],
+  "nota_legale": "Prezzi finali, senza IVA."
+}
