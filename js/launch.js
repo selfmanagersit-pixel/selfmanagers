@@ -2,10 +2,7 @@
 const LAUNCH = Date.UTC(2026, 11, 21, 13, 30);
 const html = document.documentElement;
 let skip = false;
-try {
-  if (/[?&]anteprima\b/.test(location.search)) sessionStorage.setItem('sm-anteprima', '1');
-  skip = sessionStorage.getItem('sm-anteprima') === '1';
-} catch (e) {}
+try { skip = sessionStorage.getItem('sm-live') === '1'; } catch (e) {}
 if (skip) return;
 let offset = 0;
 const now = () => Date.now() + offset;
@@ -68,6 +65,7 @@ const build = () => {
     if (!t) {
       clearInterval(iv); d.classList.add('ln-done');
       q('.ln-h').innerHTML = 'Ci siamo. <em>Benvenuti!</em>';
+      try { sessionStorage.setItem('sm-live', '1'); } catch (e) {}
       setTimeout(() => { d.classList.add('out'); setTimeout(() => location.reload(), 700); }, 1400);
     }
   };
