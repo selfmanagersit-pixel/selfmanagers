@@ -1,4 +1,5 @@
-(() => {
+(async () => {
+await (window.SM_RENDER ? window.SM_RENDER() : 0);
 const $ = (s, c = document) => c.querySelector(s);
 const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 const root = document.documentElement;
@@ -153,6 +154,16 @@ fBtns.forEach(btn => btn.addEventListener('click', () => {
   hasGsap && ScrollTrigger.refresh();
 }));
 
+// ─── PORTFOLIO FOTO: SERIE ───────────────
+const sBtns = $$('.ser-btn');
+sBtns.forEach(btn => btn.addEventListener('click', () => {
+  sBtns.forEach(b => b.classList.toggle('active', b === btn));
+  const s = btn.dataset.serie, its = $$('.ph-it');
+  its.forEach(i => i.classList.toggle('is-off', s !== 'all' && i.dataset.serie !== s));
+  if (hasGsap && !reduce) gsap.fromTo(its.filter(i => !i.classList.contains('is-off')), { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .6, stagger: .03, ease: 'expo.out' });
+  hasGsap && ScrollTrigger.refresh();
+}));
+
 // ─── LIGHTBOX ────────────────────────────
 const lb = document.createElement('div');
 lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Anteprima immagine');
@@ -164,7 +175,7 @@ const openLb = (src, alt) => { lastFocus = document.activeElement; lbImg.src = s
 const closeLb = () => { lb.classList.remove('open'); lenis && lenis.start(); lastFocus && lastFocus.focus(); };
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-lightbox]');
-  if (!t) return;
+  if (!t || (e.target.closest('a') && t.contains(e.target.closest('a')) && t !== e.target.closest('a'))) return;
   const img = t.tagName === 'IMG' ? t : $('img', t);
   if (img) { e.preventDefault(); openLb(t.dataset.full || img.currentSrc || img.src, img.alt); }
 });
@@ -206,7 +217,7 @@ const attachIframe = sc => {
   if ($('iframe', sc)) return;
   const f = document.createElement('iframe');
   f.title = 'Anteprima live ' + sc.dataset.url;
-  f.setAttribute('allow', 'fullscreen'); f.referrerPolicy = 'strict-origin-when-cross-origin';
+  f.setAttribute('allow', 'fullscreen'); f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-forms'); f.referrerPolicy = 'strict-origin-when-cross-origin';
   sc.classList.add('loading');
   const t = setTimeout(() => sc.classList.contains('loading') && goOffline(sc), 12000);
   f.addEventListener('load', () => { clearTimeout(t); sc.classList.remove('loading'); sc.classList.add('lv-ok'); });
@@ -223,6 +234,7 @@ const liveIO = 'IntersectionObserver' in window ? new IntersectionObserver(es =>
   liveIO.unobserve(e.target); startLive(e.target);
 }), { rootMargin: '300px' }) : { observe: startLive };
 $$('.screen[data-mode="live"]').forEach(sc => {
+  if ('static' in sc.dataset) return;
   liveIO.observe(sc);
   const ov = $('.screen-overlay', sc);
   ov && ov.addEventListener('click', () => sc.classList.add('is-live'));
@@ -303,7 +315,7 @@ if (pv) {
       if (pv.hidden || !fb.isConnected) return;
       if (!ok) return frame.classList.add('is-off');
       const f = document.createElement('iframe');
-      f.src = b.dataset.preview; f.title = 'Anteprima ' + b.dataset.host; f.setAttribute('allow', 'fullscreen'); f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.src = b.dataset.preview; f.title = 'Anteprima ' + b.dataset.host; f.setAttribute('allow', 'fullscreen'); f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-forms'); f.referrerPolicy = 'strict-origin-when-cross-origin';
       const t = setTimeout(() => { if (!frame.classList.contains('lv-ok')) { f.remove(); frame.classList.add('is-off'); } }, 12000);
       f.addEventListener('load', () => { clearTimeout(t); frame.classList.add('lv-ok'); });
       frame.appendChild(f);
@@ -350,8 +362,8 @@ if (stp) {
 }
 
 // ─── FORM — Email o WhatsApp ─────────────
-// "Web Design & Sviluppo" → Nicholas · altri servizi → Giuliano
-const WA_GIULIANO = '393311471560', WA_NICHOLAS = '393509664712';
+// Web/Branding/Più servizi/Non so → Nicholas · Fotografia → Vanessa · altri → Giuliano
+const WA_GIULIANO = '393311471560', WA_NICHOLAS = '393509664712', WA_VANESSA = '393483227990';
 const EMAIL = 'selfmanagers.it@gmail.com';
 const WEB_SERVICES = ['Web Design & Sviluppo', 'Branding Completo', 'Più servizi insieme', ''];
 const form = $('#contact-form');
@@ -363,7 +375,8 @@ if (form) {
     const v = id => $('#' + id).value.trim();
     const nome = `${v('f-nome')} ${v('f-cognome')}`, email = v('f-email'), tel = v('f-tel'), servizio = ($('input[name="servizio"]:checked', form) || {}).value || '', msg = v('f-messaggio');
     const canale = $('input[name="canale"]:checked', form).value;
-    const isWeb = WEB_SERVICES.includes(servizio);
+    const isWeb = WEB_SERVICES.includes(servizio), isFoto = servizio === 'Fotografia';
+    const toName = isFoto ? 'Vanessa' : isWeb ? 'Nicholas' : 'Giuliano', toWa = isFoto ? WA_VANESSA : isWeb ? WA_NICHOLAS : WA_GIULIANO;
     if (canale === 'email') {
       const subject = encodeURIComponent(`Richiesta da ${nome}${servizio ? ' — ' + servizio : ''}`);
       const body = encodeURIComponent(
@@ -373,9 +386,9 @@ if (form) {
       window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
     } else {
       const text = encodeURIComponent(
-        `Ciao ${isWeb ? 'Nicholas' : 'Giuliano'}! 👋\n\nSono *${nome}* e vi contatto tramite il sito web.\n\n📧 Email: ${email}\n` +
+        `Ciao ${toName}! 👋\n\nSono *${nome}* e vi contatto tramite il sito web.\n\n📧 Email: ${email}\n` +
         (tel ? `📞 Telefono: ${tel}\n` : '') + (servizio ? `🎯 Servizio: ${servizio}\n` : '') + `\n💬 ${msg}`);
-      window.open(`https://wa.me/${isWeb ? WA_NICHOLAS : WA_GIULIANO}?text=${text}`, '_blank', 'noopener');
+      window.open(`https://wa.me/${toWa}?text=${text}`, '_blank', 'noopener');
     }
     const btn = $('.btn-submit', form), lbl = $('.lbl', btn), orig = lbl.textContent;
     btn.classList.add('done'); lbl.textContent = canale === 'email' ? 'Email aperta!' : 'WhatsApp aperto!';

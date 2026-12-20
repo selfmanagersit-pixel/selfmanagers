@@ -1,0 +1,54 @@
+{
+  "siti": [
+    {
+      "nome": "Liuzzi",
+      "accento": "Studio",
+      "descrizione": "Studio commercialista · Fasano · Milano",
+      "tag": [
+        "Editorial",
+        "Multilingua",
+        "Booking"
+      ],
+      "url": "https://liuzzistudio.com/",
+      "colore": "t-lilac",
+      "shot_mobile": "/images/portfolio/web/liuzzi-mobile.webp",
+      "shot_desktop": "/images/portfolio/web/liuzzi-desktop.webp",
+      "logo": "",
+      "anteprima_statica": false,
+      "nome_anteprima": ""
+    },
+    {
+      "nome": "Eventi",
+      "accento": "Party Decor",
+      "descrizione": "E-commerce retail + B2B · Fasano",
+      "tag": [
+        "3D",
+        "E-commerce",
+        "B2B"
+      ],
+      "url": "https://www.eventiviviana.it/",
+      "colore": "t-ink",
+      "shot_mobile": "/images/portfolio/web/eventi-mobile.webp",
+      "shot_desktop": "/images/portfolio/web/eventi-desktop.jpg",
+      "logo": "/images/portfolio/carosello/logo-eventi.png",
+      "anteprima_statica": true,
+      "nome_anteprima": ""
+    },
+    {
+      "nome": "Macelleria Stuzzicarni",
+      "accento": "& Uliveto Loparco",
+      "descrizione": "Doppia attività · Fasano · Monopoli",
+      "tag": [
+        "Doppio brand",
+        "Video"
+      ],
+      "url": "https://loparco1996.it/",
+      "colore": "t-paper",
+      "shot_mobile": "/images/portfolio/web/loparco-mobile.webp",
+      "shot_desktop": "/images/portfolio/web/loparco-desktop.webp",
+      "logo": "",
+      "anteprima_statica": false,
+      "nome_anteprima": "Uliveto Loparco"
+    }
+  ]
+}

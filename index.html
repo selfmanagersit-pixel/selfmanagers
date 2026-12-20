@@ -3,56 +3,71 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Selfmanagers — Web Design & Social Media</title>
-<meta name="description" content="Selfmanagers: sviluppo siti web professionali e gestione social media. Trasformiamo la tua presenza digitale.">
+<script src="js/launch.js"></script>
+<title>Selfmanagers — Web Design, Social Media e Fotografia</title>
+<meta name="description" content="Selfmanagers: siti web professionali, gestione social media e servizi fotografici. Trasformiamo la tua presenza digitale.">
+<link rel="canonical" href="https://selfmanagers.it/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Selfmanagers">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Selfmanagers — Web Design, Social Media e Fotografia">
+<meta property="og:description" content="Selfmanagers: siti web professionali, gestione social media e servizi fotografici. Trasformiamo la tua presenza digitale.">
+<meta property="og:url" content="https://selfmanagers.it/">
+<meta property="og:image" content="https://selfmanagers.it/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F4F1EB">
-<link rel="icon" href="images/logo-purple.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300..800&display=swap">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.2.0/swiper-bundle.min.css">
+<link rel="stylesheet" integrity="sha384-AR6M/55P6iB8bej/EgONjLv4RiBc7Ln04qqPLrEvIcFP0aq6I4rJHd88m8xP0d4E" crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/swiper@14.2.0/swiper-bundle.min.css">
 <link rel="stylesheet" href="css/style.css">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('js')</script>
-<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/swiper@14.2.0/swiper-bundle.min.js"></script>
+<script defer integrity="sha384-XmJ9SoHtVOHoQUcKvFAzVXwdkKo1Ie3bhmSoIAkcdsHGaIrVJIkmozyq0FJeb/Ly" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script defer integrity="sha384-wl5TeDVvOWt30Pbf8aSo2ZrzsOjddu3avOBvHe+p+OhJt9gP6w9YXmDkN5DK2/dF" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script defer integrity="sha384-SWJ0lLVRoipvHh59xj0pL7uC7Ih51F+5smaFtrG+2nr+TlDZU5SYJHmxfolbeNTr" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js"></script>
+<script defer integrity="sha384-jqpi9VmOdhyLoLURgjCn7EpnG9BbnHW57ibIZoeaIU+erWDH3k8fQQg0xH2ySjnw" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script defer integrity="sha384-/RHqZ3SjkuPxoYsTTu11J3Ox7DmtTwPr2AJVTYqdoD7k+mRDlf6LhNkm1kP7pQpn" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/swiper@14.2.0/swiper-bundle.min.js"></script>
 <script defer src="js/main.js"></script>
+<script defer src="js/stats.js"></script>
 </head>
 <body>
 <header class="nav" id="nav">
   <div class="nav-inner">
     <a href="index.html" class="logo" aria-label="Selfmanagers — Home"><img src="images/logo-mark.png" alt="" width="600" height="383"><span>selfmanagers</span></a>
-    <nav aria-label="Principale"><ul class="nav-links"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
+    <nav aria-label="Principale"><ul class="nav-links"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="prezzi.html">Prezzi</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
     <a href="contatti.html" class="btn btn-dark nav-cta">Parliamone <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     <button class="menu-btn" aria-label="Apri menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
   </div>
 </header>
 <div class="mobile-menu" id="mobile-menu">
-  <ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul>
-  <p class="muted">selfmanagers.it@gmail.com<br>+39 331 147 1560 · +39 350 966 4712</p>
+  <ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="prezzi.html">Prezzi</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul>
+  <p class="muted">selfmanagers.it@gmail.com<br>+39 331 147 1560 · +39 350 966 4712 · +39 348 322 7990</p>
 </div>
 <main>
 <section class="hero">
   <div class="wrap">
     <div class="hero-top" data-reveal>
       <span class="eyebrow">Agenzia creativa</span>
-      <span class="eyebrow">Web · Social · Branding</span>
+      <span class="eyebrow">Web · Social · Foto</span>
     </div>
     <h1 class="display" data-split>Pronto a cambiare le regole del <em>gioco digitale?</em></h1>
     <div class="bento">
       <div class="tile t-white c-6 intro-tile" data-reveal>
-        <p class="lead">Sviluppiamo siti web e gestiamo i tuoi social media con strategia. Un post alla volta, ma con una visione chiara.</p>
+        <p class="lead">Sviluppiamo siti web, gestiamo i tuoi social e raccontiamo la tua attività con le foto. Un post alla volta, ma con una visione chiara.</p>
         <div class="btn-row">
           <a href="contatti.html" class="btn btn-dark">Inizia ora <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
           <a href="servizi.html" class="btn btn-ghost">Scopri i servizi</a>
         </div>
       </div>
-      <a href="chi-siamo.html" class="tile tile-img tile-link c-3 r-2" data-reveal data-cursor="Team">
-        <img src="images/chi_siamo.webp" alt="Il team Selfmanagers" style="object-position:center top" data-parallax>
+      <a href="chi-siamo.html" class="tile tile-img tile-link c-3 r-2" data-reveal data-cursor="Chi siamo" aria-label="Conosci il team: Giuliano, Nicholas e Vanessa">
+        <img src="images/team-trio.webp" alt="Il team Selfmanagers: Giuliano, Vanessa e Nicholas" style="object-position:center top" data-parallax>
         <span class="tile-arrow" style="z-index:2;color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        <div class="tile-cap"><h4>Giuliano &amp; Nicholas</h4><p>Social strategy · Web development</p></div>
+        <div class="tile-cap"><h4>Giuliano, Nicholas &amp; Vanessa</h4><p>Social · Web · Foto</p></div>
       </a>
       <div class="tile t-ink c-3 stat" data-reveal><div class="num"><span data-count="30">30</span>+</div><div class="lbl">Clienti soddisfatti</div></div>
       <div class="tile t-purple c-3 stat" data-reveal><div class="num"><span data-count="100">100</span>+</div><div class="lbl">Progetti completati</div></div>
@@ -74,8 +89,8 @@
 
 <div class="section-tight">
   <div class="marquee" aria-hidden="true"><div class="marquee-track">
-    <span>Web Design</span><i>✦</i><span>Social Media</span><i>✦</i><span>Branding</span><i>✦</i><span>Videomaking</span><i>✦</i><span>Graphic Design</span><i>✦</i><span>Logo Design</span><i>✦</i>
-    <span>Web Design</span><i>✦</i><span>Social Media</span><i>✦</i><span>Branding</span><i>✦</i><span>Videomaking</span><i>✦</i><span>Graphic Design</span><i>✦</i><span>Logo Design</span><i>✦</i>
+    <span>Web Design</span><i>✦</i><span>Social Media</span><i>✦</i><span>Branding</span><i>✦</i><span>Videomaking</span><i>✦</i><span>Fotografia</span><i>✦</i><span>Graphic Design</span><i>✦</i><span>Logo Design</span><i>✦</i>
+    <span>Web Design</span><i>✦</i><span>Social Media</span><i>✦</i><span>Branding</span><i>✦</i><span>Videomaking</span><i>✦</i><span>Fotografia</span><i>✦</i><span>Graphic Design</span><i>✦</i><span>Logo Design</span><i>✦</i>
   </div></div>
 </div>
 
@@ -83,23 +98,28 @@
   <div class="wrap">
     <div class="sec-head">
       <div><span class="eyebrow">Cosa facciamo</span><h2 class="h2" data-split>Tutto ciò che serve per <em>emergere online</em></h2></div>
-      <a href="servizi.html" class="btn btn-ghost" data-reveal>Tutti i servizi →</a>
+      <div class="sec-btns" data-reveal><a href="prezzi.html" class="btn btn-ghost">Prezzi →</a><a href="servizi.html" class="btn btn-ghost">Tutti i servizi →</a></div>
     </div>
     <div class="bento">
-      <a href="servizi.html#web" class="tile t-ink c-7 svc tile-link" data-reveal>
+      <a href="servizi.html#web" class="tile t-ink c-4 svc tile-link" data-reveal>
         <span class="tile-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         <span class="idx">01</span>
         <div class="tile-foot"><h3 class="h2" style="margin-bottom:.8rem">Web Design<br><em>&amp; Sviluppo</em></h3><p class="muted">Siti vetrina, landing page ed e-commerce veloci, responsive e ottimizzati SEO.</p></div>
       </a>
-      <a href="servizi.html#social" class="tile t-lilac c-5 svc tile-link" data-reveal>
+      <a href="servizi.html#social" class="tile t-lilac c-4 svc tile-link" data-reveal>
         <span class="tile-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         <span class="idx">02</span>
         <div class="tile-foot"><h3 class="h2" style="margin-bottom:.8rem">Social Media <em>Marketing</em></h3><p class="muted">Piani editoriali, contenuti e campagne Meta &amp; Google Ads.</p></div>
       </a>
-      <a href="servizi.html#graphic" class="tile t-white c-3 tile-link svc-mini" data-reveal><span class="idx">03</span><h3 class="h3 tile-foot">Graphic Design</h3></a>
-      <a href="servizi.html#video" class="tile t-white c-3 tile-link svc-mini" data-reveal><span class="idx">04</span><h3 class="h3 tile-foot">Videomaking</h3></a>
-      <a href="servizi.html#logo" class="tile t-white c-3 tile-link svc-mini" data-reveal><span class="idx">05</span><h3 class="h3 tile-foot">Logo Design</h3></a>
-      <a href="servizi.html#branding" class="tile t-purple c-3 tile-link svc-mini" data-reveal><span class="idx">06</span><h3 class="h3 tile-foot">Branding Completo</h3></a>
+      <a href="servizi.html#foto" class="tile t-purple c-4 svc tile-link" data-reveal>
+        <span class="tile-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="idx">03</span>
+        <div class="tile-foot"><h3 class="h2" style="margin-bottom:.8rem">Servizi <em>fotografici</em></h3><p class="muted">Shooting per locali, prodotti e persone, pronti per sito e social.</p></div>
+      </a>
+      <a href="servizi.html#graphic" class="tile t-white c-3 tile-link svc-mini" data-reveal><span class="idx">04</span><h3 class="h3 tile-foot">Graphic Design</h3></a>
+      <a href="servizi.html#video" class="tile t-white c-3 tile-link svc-mini" data-reveal><span class="idx">05</span><h3 class="h3 tile-foot">Videomaking</h3></a>
+      <a href="servizi.html#logo" class="tile t-white c-3 tile-link svc-mini" data-reveal><span class="idx">06</span><h3 class="h3 tile-foot">Logo Design</h3></a>
+      <a href="servizi.html#branding" class="tile t-lilac c-3 tile-link svc-mini" data-reveal><span class="idx">07</span><h3 class="h3 tile-foot">Branding Completo</h3></a>
     </div>
   </div>
 </section>
@@ -128,15 +148,15 @@
     <div class="swiper work-swiper">
       <div class="swiper-wrapper">
         <div class="swiper-slide logo-slide"><img src="images/portfolio/carosello/logo-eventi.png" alt="Logo Eventi Party Decor" loading="lazy"></div>
-        <div class="swiper-slide"><img src="images/portfolio/carosello/social-1.jpeg" alt="Lavoro social 1" loading="lazy"></div>
-        <div class="swiper-slide logo-fit"><img src="images/portfolio/carosello/social-2.jpeg" alt="Lavoro social 2" loading="lazy"></div>
-        <div class="swiper-slide logo-fit"><img src="images/portfolio/carosello/social-3.jpeg" alt="Lavoro social 3" loading="lazy"></div>
-        <div class="swiper-slide logo-fit"><img src="images/portfolio/carosello/social-4.jpeg" alt="Lavoro social 4" loading="lazy"></div>
-        <div class="swiper-slide"><img src="images/portfolio/carosello/social-5.jpeg" alt="Lavoro social 5" loading="lazy"></div>
-        <div class="swiper-slide logo-fit"><img src="images/portfolio/carosello/social-6.jpeg" alt="Lavoro social 6" loading="lazy"></div>
-        <div class="swiper-slide"><img src="images/portfolio/carosello/social-7.jpeg" alt="Lavoro social 7" loading="lazy"></div>
-        <div class="swiper-slide"><img src="images/portfolio/carosello/social-8.jpeg" alt="Lavoro social 8" loading="lazy"></div>
-        <div class="swiper-slide logo-fit"><img src="images/portfolio/carosello/social-9.jpeg" alt="Lavoro social 9" loading="lazy"></div>
+        <div class="swiper-slide"><img src="images/portfolio/carosello/social-1.webp" alt="Lavoro social 1" loading="lazy"></div>
+        <div class="swiper-slide logo-fit"><img src="images/portfolio/carosello/social-2.webp" alt="Lavoro social 2" loading="lazy"></div>
+        <div class="swiper-slide logo-fit"><img src="images/portfolio/carosello/social-3.webp" alt="Lavoro social 3" loading="lazy"></div>
+        <div class="swiper-slide logo-fit"><img src="images/portfolio/carosello/social-4.webp" alt="Lavoro social 4" loading="lazy"></div>
+        <div class="swiper-slide"><img src="images/portfolio/carosello/social-5.webp" alt="Lavoro social 5" loading="lazy"></div>
+        <div class="swiper-slide logo-fit"><img src="images/portfolio/carosello/social-6.webp" alt="Lavoro social 6" loading="lazy"></div>
+        <div class="swiper-slide"><img src="images/portfolio/carosello/social-7.webp" alt="Lavoro social 7" loading="lazy"></div>
+        <div class="swiper-slide"><img src="images/portfolio/carosello/social-8.webp" alt="Lavoro social 8" loading="lazy"></div>
+        <div class="swiper-slide logo-fit"><img src="images/portfolio/carosello/social-9.webp" alt="Lavoro social 9" loading="lazy"></div>
       </div>
       <div class="swiper-pagination"></div>
     </div>
@@ -150,13 +170,13 @@
       <a href="contatti.html" class="btn btn-light">Consulenza gratuita <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
     <div class="footer-grid">
-      <div><h5>Selfmanagers</h5><p>Agenzia creativa: siti web, social media, grafica e branding. Un post alla volta, con una visione chiara.</p></div>
-      <div><h5>Pagine</h5><ul><li><a href="index.html">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul></div>
-      <div><h5>Contatti</h5><ul><li><a href="mailto:selfmanagers.it@gmail.com">selfmanagers.it@gmail.com</a></li><li><a href="tel:+393311471560">+39 331 147 1560</a></li><li><a href="tel:+393509664712">+39 350 966 4712</a></li></ul></div>
+      <div><h5>Selfmanagers</h5><p>Agenzia creativa: siti web, social media, fotografia, grafica e branding. Un post alla volta, con una visione chiara.</p></div>
+      <div><h5>Pagine</h5><ul><li><a href="index.html">Home</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="prezzi.html">Prezzi</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contatti.html">Contatti</a></li></ul></div>
+      <div><h5>Contatti</h5><ul><li><a href="mailto:selfmanagers.it@gmail.com">selfmanagers.it@gmail.com</a></li><li><a href="tel:+393311471560">+39 331 147 1560</a></li><li><a href="tel:+393509664712">+39 350 966 4712</a></li><li><a href="tel:+393483227990">+39 348 322 7990</a></li></ul></div>
       <div><h5>Social</h5><ul><li><a href="https://www.instagram.com/selfmanagers?igsh=b21jdWtxZGg1ZW9y" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/share/1TnaELLBbr/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
     </div>
     <div class="wordmark" aria-hidden="true"><img src="images/logo-mark-white.png" alt="" width="600" height="383"><span>selfmanagers</span></div>
-    <div class="footer-bottom"><span>© 2026 Selfmanagers</span><span>Tutti i diritti riservati</span></div>
+    <div class="footer-bottom"><span>© 2026 Selfmanagers</span><span><a href="privacy.html">Privacy</a> · Tutti i diritti riservati</span></div>
   </div>
 </footer>
 <div class="m-cta" aria-hidden="true"><a href="contatti.html" class="m-cta-main" tabindex="-1">Parliamo del tuo progetto <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="https://wa.me/393311471560" target="_blank" rel="noopener" class="m-cta-wa" tabindex="-1" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89S18.6 0 12.05 0zm5.42 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49 2.5 1.08 3 .86 3.57.8.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35z"/></svg></a></div>

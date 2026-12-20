@@ -1,0 +1,80 @@
+{
+  "progetti": [
+    {
+      "img": "/images/portfolio/social/social-1.webp",
+      "settore": "Ristorazione",
+      "nome": "Tutto Pronto da Gianni",
+      "descrizione": "Gestione social e creazione contenuti"
+    },
+    {
+      "img": "/images/portfolio/social/social-2.webp",
+      "settore": "Frantoio",
+      "nome": "Frantoio Latartara",
+      "descrizione": "Gestione social e creazione contenuti"
+    },
+    {
+      "img": "/images/portfolio/social/social-3.webp",
+      "settore": "Ortofrutta",
+      "nome": "Le Primizie dell'Orto",
+      "descrizione": "Gestione social e creazione contenuti"
+    },
+    {
+      "img": "/images/portfolio/social/social-4.webp",
+      "settore": "Sport",
+      "nome": "Basket Castellana",
+      "descrizione": "Gestione social e creazione contenuti"
+    }
+  ],
+  "galleria": [
+    {
+      "img": "/images/portfolio/carosello/logo-eventi.png",
+      "alt": "Logo Eventi Party Decor",
+      "tipo": "logo-grande"
+    },
+    {
+      "img": "/images/portfolio/carosello/social-1.webp",
+      "alt": "Lavoro social 1",
+      "tipo": "foto"
+    },
+    {
+      "img": "/images/portfolio/carosello/social-2.webp",
+      "alt": "Lavoro social 2",
+      "tipo": "logo"
+    },
+    {
+      "img": "/images/portfolio/carosello/social-3.webp",
+      "alt": "Lavoro social 3",
+      "tipo": "logo"
+    },
+    {
+      "img": "/images/portfolio/carosello/social-4.webp",
+      "alt": "Lavoro social 4",
+      "tipo": "logo"
+    },
+    {
+      "img": "/images/portfolio/carosello/social-5.webp",
+      "alt": "Lavoro social 5",
+      "tipo": "foto"
+    },
+    {
+      "img": "/images/portfolio/carosello/social-6.webp",
+      "alt": "Lavoro social 6",
+      "tipo": "logo"
+    },
+    {
+      "img": "/images/portfolio/carosello/social-7.webp",
+      "alt": "Lavoro social 7",
+      "tipo": "foto"
+    },
+    {
+      "img": "/images/portfolio/carosello/social-8.webp",
+      "alt": "Lavoro social 8",
+      "tipo": "foto"
+    },
+    {
+      "img": "/images/portfolio/carosello/social-9.webp",
+      "alt": "Lavoro social 9",
+      "tipo": "logo"
+    }
+  ]
+}
