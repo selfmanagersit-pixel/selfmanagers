@@ -782,3 +782,4 @@ a.tile-arrow:hover{transform:rotate(-45deg);background:var(--magenta);color:#fff
 .legal a{color:var(--purple);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .legal-date{font-size:.85rem!important;color:var(--muted)!important}
 .footer-bottom a{text-decoration:underline;text-underline-offset:3px}
+.footer-legal{margin-top:clamp(18px,2vw,28px);max-width:72ch;font-family:var(--f-body);font-size:.82rem;line-height:1.55;opacity:.6}
