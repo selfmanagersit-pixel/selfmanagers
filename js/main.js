@@ -167,20 +167,60 @@ sBtns.forEach(btn => btn.addEventListener('click', () => {
 // ─── LIGHTBOX ────────────────────────────
 const lb = document.createElement('div');
 lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Anteprima immagine');
-lb.innerHTML = '<button class="lb-close" aria-label="Chiudi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button><img alt="">';
+const lbArr = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+lb.innerHTML = '<button class="lb-close" aria-label="Chiudi">' + lbArr('M18 6L6 18M6 6l12 12') + '</button><button class="lb-nav lb-prev" aria-label="Foto precedente">' + lbArr('M15 18l-6-6 6-6') + '</button><img alt=""><button class="lb-nav lb-next" aria-label="Foto successiva">' + lbArr('M9 18l6-6-6-6') + '</button><span class="lb-count" aria-live="polite"></span>';
 document.body.appendChild(lb);
-const lbImg = $('img', lb);
-let lastFocus = null;
-const openLb = (src, alt) => { lastFocus = document.activeElement; lbImg.src = src; lbImg.alt = alt || ''; lb.classList.add('open'); lenis && lenis.stop(); $('.lb-close', lb).focus(); };
+const lbImg = $('img', lb), lbCount = $('.lb-count', lb);
+let lastFocus = null, lbItems = [], lbIdx = 0, lbBusy = 0;
+const lbSrc = t => { const i = t.tagName === 'IMG' ? t : $('img', t); return i ? [t.dataset.full || i.currentSrc || i.src, i.alt] : null; };
+const lbShow = (i, dir = 0) => {
+  lbIdx = (i + lbItems.length) % lbItems.length;
+  const [src, alt] = lbSrc(lbItems[lbIdx]);
+  lbImg.style.setProperty('--dx', dir * 40 + 'px'); lbImg.classList.add('swap');
+  const done = () => { lbImg.src = src; lbImg.alt = alt || ''; requestAnimationFrame(() => lbImg.classList.remove('swap')); };
+  dir ? setTimeout(done, 160) : done();
+  lb.classList.toggle('multi', lbItems.length > 1);
+  lbCount.textContent = lbItems.length > 1 ? `${lbIdx + 1} / ${lbItems.length}` : '';
+  [lbIdx + 1, lbIdx - 1].forEach(k => { const s = lbSrc(lbItems[(k + lbItems.length) % lbItems.length]); s && (new Image().src = s[0]); });
+};
+const lbStep = d => { if (lbItems.length < 2 || Date.now() < lbBusy) return; lbBusy = Date.now() + 350; lbShow(lbIdx + d, d); };
+const openLb = t => {
+  const box = t.closest('.ph-grid,.sc-grid,.swiper-wrapper');
+  lbItems = box ? $$('[data-lightbox]', box).filter(x => x.offsetParent !== null && lbSrc(x)) : [t];
+  if (!lbItems.includes(t)) lbItems = [t];
+  lastFocus = document.activeElement; lbShow(lbItems.indexOf(t));
+  lb.classList.add('open'); lenis && lenis.stop(); $('.lb-close', lb).focus();
+};
 const closeLb = () => { lb.classList.remove('open'); lenis && lenis.start(); lastFocus && lastFocus.focus(); };
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-lightbox]');
-  if (!t || (e.target.closest('a') && t.contains(e.target.closest('a')) && t !== e.target.closest('a'))) return;
-  const img = t.tagName === 'IMG' ? t : $('img', t);
-  if (img) { e.preventDefault(); openLb(t.dataset.full || img.currentSrc || img.src, img.alt); }
+  if (!t || lb.contains(t) || (e.target.closest('a') && t.contains(e.target.closest('a')) && t !== e.target.closest('a'))) return;
+  if (lbSrc(t)) { e.preventDefault(); openLb(t); }
 });
-lb.addEventListener('click', e => { if (e.target === lb || e.target.closest('.lb-close')) closeLb(); });
-document.addEventListener('keydown', e => e.key === 'Escape' && lb.classList.contains('open') && closeLb());
+lb.addEventListener('click', e => {
+  if (e.target.closest('.lb-prev')) return lbStep(-1);
+  if (e.target.closest('.lb-next')) return lbStep(1);
+  if (e.target === lb || e.target.closest('.lb-close')) closeLb();
+});
+document.addEventListener('keydown', e => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLb();
+  else if (e.key === 'ArrowRight') lbStep(1);
+  else if (e.key === 'ArrowLeft') lbStep(-1);
+});
+let lbX = null, lbY = 0;
+lb.addEventListener('touchstart', e => { lbX = e.touches[0].clientX; lbY = e.touches[0].clientY; }, { passive: true });
+lb.addEventListener('touchend', e => {
+  if (lbX === null) return;
+  const dx = e.changedTouches[0].clientX - lbX, dy = e.changedTouches[0].clientY - lbY; lbX = null;
+  if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) lbStep(dx < 0 ? 1 : -1);
+  else if (dy > 90 && Math.abs(dy) > Math.abs(dx)) closeLb();
+}, { passive: true });
+lb.addEventListener('wheel', e => {
+  e.preventDefault();
+  const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+  if (Math.abs(d) > 8) lbStep(d > 0 ? 1 : -1);
+}, { passive: false });
 
 
 // ─── SITE SHOWCASE ───────────────────────
